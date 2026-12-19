@@ -1,0 +1,29 @@
+{
+ "name": "Азыр — продукты за 15 минут",
+ "short_name": "Азыр",
+ "start_url": "/azyr/",
+ "scope": "/azyr/",
+ "display": "standalone",
+ "background_color": "#FAF5EC",
+ "theme_color": "#D10F28",
+ "icons": [
+  {
+   "src": "/azyr/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/azyr/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/azyr/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
