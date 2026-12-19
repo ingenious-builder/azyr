@@ -1,0 +1,17 @@
+{
+ "name": "Азыр — продукты за 15 минут",
+ "short_name": "Азыр",
+ "start_url": "/azyr/",
+ "scope": "/azyr/",
+ "display": "standalone",
+ "background_color": "#D10F28",
+ "theme_color": "#D10F28",
+ "icons": [
+  {
+   "src": "/azyr/apple-touch-icon.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
